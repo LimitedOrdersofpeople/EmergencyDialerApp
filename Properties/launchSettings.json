@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "EmergencyDialerApp": {
+      "commandName": "MsixPackage"
+    }
+  }
+}
